@@ -6,6 +6,8 @@ This project performs **unsupervised clustering analysis** on historical gold pr
 
 ---
 
+Dataset link: [Gold price dataset](https://www.kaggle.com/datasets/faisaljanjua0555/daily-gold-price-historical-dataset)
+
 ## Dataset
 
 * **File:** `gold.csv`
